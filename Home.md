@@ -1,4 +1,4 @@
-# State Diagram
+# SCTP Stream State Diagram
 
 ```mermaid
 stateDiagram-v2
