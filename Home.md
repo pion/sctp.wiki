@@ -1,4 +1,8 @@
-# SCTP Stream State Diagram
+# pion/sctp Implementation Note
+## Association
+
+## Stream
+### Stream State Diagram
 
 ```mermaid
 stateDiagram-v2
